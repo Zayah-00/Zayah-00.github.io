@@ -1,1 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Issiah Hostick, Mathematics and Computer Science student at Elizabeth City State University.">
+  <title>Issiah Hostick | Professional Portfolio</title>
+  <style>
+    :root {
+      --navy: #173b68;
+      --blue: #285887;
+      --silver: #c5ccd5;
+      --pale: #eef2f6;
+      --ink: #1d2938;
+      --muted: #5d6b7b;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: #f5f7fa;
+      line-height: 1.65;
+    }
+    a { color: var(--blue); }
+    .topbar {
+      background: var(--navy);
+      color: var(--white);
+      padding: 15px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .brand { color: white; font-size: 1.15rem; font-weight: 700; letter-spacing: .08em; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: white; text-decoration: none; font-size: .92rem; }
+    nav a:hover { color: var(--silver); }
+    .hero {
+      background: linear-gradient(125deg, #173b68, #285887);
+      color: white;
+      padding: 72px 6%;
+    }
+    .hero-inner {
+      max-width: 1100px; margin: auto;
+      display: grid; grid-template-columns: 1.5fr 1fr;
+      align-items: center; gap: 55px;
+    }
+    .eyebrow {
+      color: #d8e1eb; text-transform: uppercase;
+      letter-spacing: .16em; font-size: .78rem; font-weight: 700;
+      margin-bottom: 13px;
+    }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.08; margin-bottom: 17px; }
+    .hero p { max-width: 620px; color: #edf2f7; font-size: 1.08rem; }
+    .hero .role { font-size: 1.15rem; font-weight: 600; margin-bottom: 14px; }
+    .portrait-wrap { justify-self: center; }
+    .portrait {
+      width: min(100%, 300px); aspect-ratio: 4 / 5;
+      object-fit: cover; object-position: center top;
+      border: 6px solid rgba(255,255,255,.82);
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(0,0,0,.25);
+      display: block;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+    .btn {
+      display: inline-block; padding: 11px 19px; border-radius: 7px;
+      text-decoration: none; font-weight: 700; transition: .2s ease;
+    }
+    .btn-light { background: white; color: var(--navy); }
+    .btn-outline { border: 1px solid rgba(255,255,255,.75); color: white; }
+    .btn:hover { transform: translateY(-2px); }
+    main { max-width: 1100px; margin: 0 auto; padding: 48px 24px 70px; }
+    section { margin-bottom: 28px; scroll-margin-top: 25px; }
+    .panel {
+      background: white; border: 1px solid #e0e5eb;
+      border-radius: 14px; padding: 30px;
+      box-shadow: 0 5px 18px rgba(25,45,70,.045);
+    }
+    h2 { color: var(--navy); font-size: 1.65rem; margin-bottom: 15px; }
+    h3 { color: var(--navy); margin-bottom: 5px; }
+    .lead { font-size: 1.04rem; color: #344253; }
+    .subtle { color: var(--muted); }
+    .education-grid, .card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .info-card, .project-card {
+      background: var(--pale); border: 1px solid #e0e5eb;
+      border-radius: 10px; padding: 18px;
+    }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    .tag-list li {
+      background: #eaf0f6; border: 1px solid #d3dce6;
+      color: var(--navy); border-radius: 999px;
+      padding: 7px 13px; font-size: .92rem;
+    }
+    .project-card p { color: var(--muted); }
+    .activity-list { list-style: none; display: grid; gap: 12px; }
+    .activity-list li { padding: 13px 15px; background: var(--pale); border-left: 4px solid var(--silver); border-radius: 5px; }
+    .resume-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .resume-row .btn { background: var(--navy); color: white; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
+    .contact-links a { font-weight: 700; text-decoration: none; }
+    footer { background: #122e50; color: #dce5ee; text-align: center; padding: 22px; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .topbar { align-items: flex-start; flex-direction: column; }
+      .hero { padding: 48px 6%; }
+      .hero-inner { grid-template-columns: 1fr; gap: 30px; }
+      .portrait-wrap { grid-row: 1; }
+      .portrait { width: min(68vw, 250px); }
+      .education-grid, .card-grid { grid-template-columns: 1fr; }
+      .panel { padding: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">IH.</div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Professional Portfolio</div>
+        <h1>Issiah Hostick</h1>
+        <p class="role">Mathematics · Computer Science · Data Science</p>
+        <p>
+          I am a Mathematics and Computer Science student at Elizabeth City State University,
+          interested in bringing together technology, data, and business to solve problems
+          and support effective project management.
+        </p>
+        <div class="actions">
+          <a class="btn btn-light" href="#about">Learn More</a>
+          <a class="btn btn-outline" href="assets/resume.docx" download>Download Resume</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="assets/profile.webp" alt="Professional portrait of Issiah Hostick">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="panel">
+      <h2>About Me</h2>
+      <p class="lead">
+        I am a double major in Mathematics and Computer Science at Elizabeth City State
+        University, with a concentration in Data Science and a minor in Business Administration.
+        My academic interests bring together analytical thinking, technology, and business.
+      </p>
+      <p style="margin-top:14px">
+        I am exploring project management as a career direction and am interested in how
+        strong communication, organization, data, and problem-solving can help teams reach
+        their goals. Through coursework, employment, tutoring, and campus leadership, I
+        continue to build my technical, leadership, and collaboration skills.
+      </p>
+    </section>
+
+    <section id="education" class="panel">
+      <h2>Education</h2>
+      <div class="info-card">
+        <h3>Elizabeth City State University</h3>
+        <p>Bachelor of Science in Mathematics and Computer Science</p>
+        <p>Concentration: Data Science</p>
+        <p>Minor: Business Administration</p>
+        <p class="subtle">Expected Graduation: May 2029 · GPA: 3.638</p>
+        <p class="subtle">Honors: Dean's List · DevCon Scholar, 2026</p>
+      </div>
+      <h3 style="margin-top:20px">Relevant Coursework</h3>
+      <p class="subtle">Calculus I, Calculus II, Basic Statistics, Programming I, Programming II</p>
+    </section>
+
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <h3>Technical</h3>
+      <ul class="tag-list" style="margin:10px 0 20px">
+        <li>Python</li><li>Java</li><li>Data Analysis</li><li>Microsoft Office</li>
+        <li>Programming Fundamentals</li>
+      </ul>
+      <h3>Professional</h3>
+      <ul class="tag-list" style="margin-top:10px">
+        <li>Leadership</li><li>Team Management</li><li>Critical Thinking</li>
+        <li>Problem Solving</li><li>Communication</li><li>Time Management</li>
+        <li>Attention to Detail</li><li>Patience</li><li>Flexibility</li>
+        <li>Creative Thinking</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Academic Projects & Learning</h2>
+      <p class="subtle" style="margin-bottom:16px">
+        A selection of areas I have been developing through coursework. Individual project
+        links can be added as the work is published.
+      </p>
+      <div class="card-grid">
+        <article class="project-card">
+          <h3>Programming Coursework</h3>
+          <p>Building programming logic and problem-solving skills through coursework in programming.</p>
+        </article>
+        <article class="project-card">
+          <h3>Data Structures</h3>
+          <p>Studying how information is organized and managed using common data structures.</p>
+        </article>
+        <article class="project-card">
+          <h3>Web Design</h3>
+          <p>Learning the fundamentals of creating and styling web pages.</p>
+        </article>
+        <article class="project-card">
+          <h3>Mathematics & Statistics</h3>
+          <p>Developing analytical skills through calculus, statistics, and mathematical coursework.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="leadership" class="panel">
+      <h2>Leadership & Involvement</h2>
+      <ul class="activity-list">
+        <li><strong>Secretary</strong> — Phi Beta Sigma Fraternity, Inc.</li>
+        <li><strong>Treasurer</strong> — Vike Nu Models Inc.</li>
+        <li><strong>Treasurer</strong> — Essence of Praise Gospel Choir</li>
+        <li><strong>College Mathematics Tutor</strong> — 2026–2027 School Year</li>
+      </ul>
+    </section>
+
+    <section id="experience" class="panel">
+      <h2>Professional Experience</h2>
+      <div style="display:grid;gap:18px">
+        <div>
+          <h3>Chili's — Team Member</h3>
+          <p class="subtle">August 2024 – Present</p>
+          <p>Provide service in a fast-paced environment, train new team members, and maintain operational standards.</p>
+        </div>
+        <div>
+          <h3>Papa John's Pizza — Assistant General Manager</h3>
+          <p class="subtle">June 2022 – May 2024</p>
+          <p>Supported daily operations, trained and coached team members, coordinated shift responsibilities, and helped reduce food usage through inventory and portion controls.</p>
+        </div>
+        <div>
+          <h3>Wingstop — Assistant General Manager</h3>
+          <p class="subtle">January 2021 – May 2022</p>
+          <p>Helped oversee shifts, train staff, maintain operating standards, and support team performance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="panel">
+      <div class="resume-row">
+        <div>
+          <h2>Resume</h2>
+          <p class="subtle">View or download my resume for additional details about my education, experience, and skills.</p>
+        </div>
+        <a class="btn" href="assets/resume.docx" download>Download Resume</a>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Connect With Me</h2>
+      <p>I'm always interested in connecting with people across mathematics, technology, data, and project management.</p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/hostick00" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hostickissiah@gmail.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Issiah Hostick · Professional Portfolio</p>
+  </footer>
+</body>
+</html>
